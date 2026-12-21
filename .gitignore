@@ -1,0 +1,8 @@
+# Personal data: never commit
+travelers.md
+trips/
+app/docs/
+app/audio/
+bot/context/*.local.md
+.DS_Store
+node_modules/
